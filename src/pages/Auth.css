@@ -1,0 +1,56 @@
+
+.auth{
+    padding: 20px;
+    background: linear-gradient(71.17deg, #FEAF00 19.35%, #F8D442 90.12%);
+    img{
+        width: 151px;
+    }
+    .maxWidth{
+    max-width: 476px;
+    }
+    .cardPadding{
+        padding: 32px 30px 20px 30px;
+    }
+    .cardBodyPadding{
+        padding: 35px 0px 40px 0;
+    }
+    .mb21{
+        margin-bottom: 21px !important;
+    }
+    .buttonsPadding{
+        padding: 10px;
+    }
+                            /* Form radius */
+    .rounded20{
+        border-radius: 20px !important;
+    }
+                    /* button in log in */
+    .marginTopButton{
+        margin-top: 22px !important; 
+    }
+}
+
+
+
+@media screen and (min-width : 1440px){
+    .auth{
+        .cardBodyPadding{
+            padding: 43px 0px 50px 0;
+        }
+        .buttonsPadding{
+            padding: 14px;
+        }
+    }
+}
+
+@media screen and (max-width : 992px){
+    .auth{
+        .cardPadding{
+            padding: 22px 20px 10px 20px;
+        }
+        .cardBodyPadding{
+            padding: 25px 0px 30px 0;
+        }    
+    }
+
+}

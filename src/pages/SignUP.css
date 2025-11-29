@@ -1,0 +1,38 @@
+.signup{
+    form{
+        display: grid !important;
+        grid-template-columns: repeat(2 , 1fr);
+        grid-template-rows: repeat(5 , auto);
+        align-items: end;
+        gap: 8px 24px !important;
+        button{
+            grid-column: 1/3;
+        }
+        .marginTopButton{
+            margin-top: 0 !important;
+        }
+    }
+    .cardBodyPadding{
+        padding: 25px 0px 18px 0;
+    }
+}
+
+@media screen and (min-width : 1440px){
+    .signup{
+        form{
+            gap: 16px 24px !important;
+            .marginTopButton{
+                margin-top: 0 !important;
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width : 992px){
+    .signup{
+        form{
+            gap: 8px 12px !important;
+        }
+    }
+}

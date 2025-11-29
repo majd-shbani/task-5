@@ -1,0 +1,153 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+.montserrat-uniquifier {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+:root{
+  --myColor: #FEAF00;
+  --background-color :#F2EAE1;
+  --GrayColor : #CDCDCD;
+  --silverColor : #6C6C6C;
+}
+
+                                        /* General classes */
+
+  /* for inputs */
+.form-control:focus{
+  border-color: #FEAF00 !important;
+  outline: #FEAF00 !important;
+  box-shadow: 0 0 5px 0.25rem #f5bf4c !important;
+}
+.form-control::placeholder{
+  color: var(--GrayColor) !important;
+}
+
+                        /* Input [ type:photo ] */
+.photoInput{
+  width: 70px;
+  height: 70px;
+  border: 1px dashed #384EB74D;
+  background-color: #F8F8FF;
+  cursor: pointer;
+}
+
+                        /* whiteSpacing */
+.whiteSpacing{
+  padding: 24px 109px 14px 64px !important;
+}
+.titlePAdding{
+  padding: 20px 0px !important;
+}
+
+                        /* font size */
+.fS12{
+  font-size: 12px !important;
+}
+.fS14{
+  font-size: 14px !important;
+}
+.fS22{
+  font-size: 22px !important;
+}
+.fS17{
+  font-size: 17px !important;
+}
+.fS32{
+  font-size: 32px !important;
+}
+.fS40{
+  font-size: 30px !important;
+}
+.fS45{
+  font-size: 45px !important;
+}
+.fS60{
+  font-size: 60px !important;
+}
+
+                        /*  colors */
+.bGColor{
+  background-color: var(--myColor) !important;
+}
+.colorOrange{
+  color: var(--myColor) !important;
+}
+.bg{
+  background-color: var(--background-color) !important;
+}
+.silverColor{
+  color: var(--silverColor) !important;
+}
+.cHalfGray{
+  color: #8080808C !important;
+}
+
+
+
+
+
+                                        /* big screen */
+
+@media screen and (min-width : 1440px){
+  .inpuPadding{
+    padding: 14px 0p 15px 15px !important;
+  }
+  .photoInput{
+    width: 100px;
+    height: 100px;
+  }
+  .fS45{
+    font-size: 60px !important;
+  }
+  .fS40{
+    font-size: 40px !important;
+  }
+}
+
+
+
+
+
+                                        /* small screen */
+
+@media screen and (max-width : 992px){
+  .photoInput{
+    width: 50px;
+    height: 50px;
+  }
+                        /* font size */
+  .fS14{
+  font-size: 10px !important;
+  }
+  .fS17{
+    font-size: 13px !important;
+  }
+  .fS60{
+    font-size: 20px !important;
+  }
+  .fS32{
+    font-size: 22px !important;
+  }
+  .fS40{
+    font-size: 20px !important;
+  }
+  .fS45{
+    font-size: 20px !important;
+  }
+
+                        /* whiteSpacing */
+  .whiteSpacing{
+    padding: 24px 20px 5px 10px !important;
+  }
+  .titlePAdding{
+    padding: 30px 0px;
+  }
+}

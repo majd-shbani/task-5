@@ -1,0 +1,39 @@
+.showItem{
+    padding: 24px 64px;
+    .imgContainer{
+        max-height: 240px !important;
+        max-width: 240px !important;
+    }
+    &.gap40{
+        gap: 5px;
+    }
+}
+
+                                        /* small screen */
+
+@media screen and (max-width : 992px){
+    .showItem{
+        padding: 10px 20px;
+        .imgContainer{
+            max-height: 140px !important;
+            max-width: 140px !important;
+        }
+        &.gap40{
+            gap: 16px;
+        }
+    }
+}
+
+
+@media screen and (min-width : 1440px){
+    .showItem{
+        padding: 24px 64px 48px 64px;
+        .imgContainer{
+            max-height: 373px !important;
+            max-width: 373px !important;
+        }
+        &.gap40{
+            gap: 30px;
+        }
+    }
+}

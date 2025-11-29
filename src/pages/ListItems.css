@@ -1,0 +1,94 @@
+.listItem{
+    .windowContainer{
+        backdrop-filter: blur(30px) !important;
+        background: #00000080 !important;
+        z-index: 10;
+        .window{
+            max-width: 750px;
+            height: 321px;
+            .windowButtonPadding{
+                padding: 8px 52px !important;
+            }
+        }
+    }
+    .itemsContainer{
+        grid-template-columns: repeat(4 , 1fr);
+        grid-template-rows: repeat(2 , 1fr) !important;
+        .item{
+            width: 25%;
+            max-height:208px !important;
+            max-width: 208px !important;
+        }
+    }
+    .item:hover{
+        opacity: 0.9;
+        .show{
+            background-color: #F2EAE1B2 !important;
+            display: flex !important;
+            z-index: 1;
+        }
+    }
+    ul{
+        .page-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 35px !important;
+            height: 35px !important;
+            color: black !important;
+            border-radius: 50% !important;
+            border: 1px solid #F1F1F1 !important;
+        }
+        .page-link:focus{
+            box-shadow: 0 0 5px 0.25rem #f5bf4c !important;
+            background-color: #ffae00 !important;
+            border: 1px solid #ffae00 !important;
+        }
+        .active{
+            .page-link {
+                color: white !important;
+                border: none;
+                background-color: #FEAF00 !important;
+            }
+        }
+    }
+}
+
+
+@media screen and (min-width : 1440px){
+    .listItem{
+        .windowContainer{
+            .window{
+                max-width: 948px;
+                .windowButtonPadding{
+                    padding: 11px 72px !important;
+                } 
+            }
+        }
+    ul{
+        .page-link {
+            width: 60px !important;
+            height: 60px !important;
+        }
+    }
+    }
+}
+
+
+@media screen and (max-width : 992px){
+    .listItem{
+        .windowContainer{
+            .window{
+                .windowButtonPadding{
+                    padding: 11px 32px !important;
+                } 
+            }
+        }
+        .itemsContainer{
+            .item{
+                max-height:108px !important;
+                max-width: 108px !important;
+            }
+        }
+    }
+}

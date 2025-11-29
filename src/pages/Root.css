@@ -1,0 +1,39 @@
+.root{
+    .rootCard{
+        max-width: 270px !important;
+        padding: 35px 40px 31px 40px;
+    }
+    .cardBodyPadding{
+        padding: 30px 0px 40px 0px;
+    }
+    .logOutMargin{
+        margin-left: 23px;
+    }
+}
+
+
+@media screen and (max-width : 992px){
+    .root{
+        .rootCard{
+            padding: 20px;
+            max-width: 240px;
+            min-width: 134px !important;
+        }
+        .logOutMargin{
+            margin-left: 10px !important;
+        }
+    }
+}
+
+
+
+@media screen and (min-width : 1440px){
+    .root{
+        .cardBodyPadding{
+            padding: 54px 0px 90px 0px;
+        }
+        .marginRight{
+            margin-right: 19px !important;
+        }
+    }
+}
